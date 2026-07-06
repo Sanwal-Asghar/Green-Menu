@@ -1,0 +1,69 @@
+
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body {
+  height: 100%;
+  width: 100%;
+  font-family: "Manrope", sans-serif;
+}
+
+
+.abc{
+       padding-left: 3vh;
+}
+
+.m-1{
+       margin-top: 2.5vh;
+}
+
+.p1{
+     padding: 20px;
+}
+
+.p2{
+      padding: 12px;
+}
+
+.p-b{
+        padding: 12px;
+}
+
+.pt{
+      padding-top: 5vh;
+}
+
+.pb{
+      padding-bottom: 3vh;
+}
+
+.p-slide{
+       padding: 2vh;
+}
+
+.p-card2{
+       padding: 1vh;  
+}
+
+.mt-c{
+       margin-top: 4vh;
+}
+
+.m-tax{
+       margin-top: 4vh ;
+}
+
+.p-tax{
+       padding: 3.5vh;
+}
+.p-em{
+       padding: 5vh;
+}
